@@ -1,4 +1,8 @@
 window.archiveExtraIdeas = [
+ { href: 'nasuno.html', title: 'Nasu no Yoichi and the Battle of Yashima', category: 'history', preview: "The legendary Minamoto warrior whose extraordinary feat at the Battle of Yashima became one of Japan's most famous stories of courage and skill." },
+
+     { href: 'theoryofforms.html', title: 'Theory of Forms (Plato) ', category: 'philosophy', preview: "Plato's Theory of Forms argues that true reality exists in an eternal and perfect realm, while the physical world is merely an imperfect reflection of these ideal Forms." },
+ 
      { href: 'musicwaves.html', title: 'Music and Focus: The Effects of Instrumental and Lyrical Music on Alpha and Beta Brain Waves', category: 'neuroscience', preview: 'Investigate differences in alpha and beta power during reading tasks under different listening conditions.' },
     { href: 'logarithms2.html', title: 'Logarithms — Part 2: Logarithmic Equations ', category: 'math', preview: 'Learn how to solve logarithmic equations using logarithmic properties, algebraic transformations, and domain restrictions.' },
  
