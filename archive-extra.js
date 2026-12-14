@@ -1,8 +1,8 @@
 window.archiveExtraIdeas = [
+   { href: 'vacuumdecay.html.html', title: 'Vacuum Decay', category: 'physics', preview: 'Could the universe exist in an unstable vacuum state? Explore how quantum tunneling could theoretically trigger a transition to a lower-energy state, fundamentally changing the structure of physical reality.' }, 
   { href: 'publicchoicet.html', title: ' Public Choice Theory', category: 'economics', preview: 'What happens when economic reasoning is applied to politics? Explore how voters, politicians, and bureaucrats make decisions based on incentives, personal interests, and institutional constraints.' },
   { href: 'attributiont.html', title: 'Attribution Theory', category: 'psychology', preview: 'Could a dream mean something different from what it appears to show? Discover Sigmund Freud’s theory' },
- { href: 'ramseyt.html', title: 'Ramsey Theory', category: 'math', preview: 'How does mathematical order emerge within seemingly chaotic structures? Explore Ramsey Theory and the conditions under which patterns become inevitable in sufficiently large systems.' },
-  
+ { href: 'ramseyt.html', title: 'Ramsey Theory', category: 'math', preview: 'How does mathematical order emerge within seemingly chaotic structures? Explore Ramsey Theory and the conditions under which patterns become inevitable in sufficiently large systems.' }, 
  { href: 'nasuno.html', title: 'Nasu no Yoichi and the Battle of Yashima', category: 'history', preview: "The legendary Minamoto warrior whose extraordinary feat at the Battle of Yashima became one of Japan's most famous stories of courage and skill." },
  { href: 'theoryofforms.html', title: 'Theory of Forms (Plato) ', category: 'philosophy', preview: "Plato's Theory of Forms argues that true reality exists in an eternal and perfect realm, while the physical world is merely an imperfect reflection of these ideal Forms." },
  { href: 'musicwaves.html', title: 'Music and Focus: The Effects of Instrumental and Lyrical Music on Alpha and Beta Brain Waves', category: 'neuroscience', preview: 'Investigate differences in alpha and beta power during reading tasks under different listening conditions.' },
