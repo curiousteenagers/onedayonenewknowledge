@@ -1,4 +1,7 @@
 window.archiveExtraIdeas = [
+   { href: 'circadianmetabolism.html', title: 'Circadian Rhythms and Metabolism', category: 'biology', preview: "How does disrupting the body's internal clock affect metabolism, insulin sensitivity, and hormonal regulation?." },
+{ href: 'confirmationbias .html', title: 'Confirmation Bias vs. Information Bubbles ', category: 'psychology', preview: "How do recommendation algorithms and social groups reinforce existing beliefs and influence the information we encounter?" },
+
    { href: 'panpvsillu.html', title: 'Panpsychism vs. Illusionism ', category: 'philosophy', preview: "Is consciousness a fundamental feature of reality, or does the brain construct our perception of subjective experience? Explore two competing philosophical approaches to the nature of consciousness." },
  { href: 'cotard.html', title: "Cotard's Syndrome", category: 'neuroscience', preview: "How can disruptions in self-perception and emotional processing influence a person's sense of existence? Explore the rare neurological and psychiatric phenomenon known as Cotard's syndrome." },
    { href: 'vacuumdecay.html', title: 'Vacuum Decay', category: 'physics', preview: 'Could the universe exist in an unstable vacuum state? Explore how quantum tunneling could theoretically trigger a transition to a lower-energy state, fundamentally changing the structure of physical reality.' }, 
