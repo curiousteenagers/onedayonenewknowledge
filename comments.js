@@ -24,9 +24,19 @@ async function cargarComentarios() {
     return;
   }
 
-  list.innerHTML = (data || [])
-    .map(c => `<article><strong>${escapeHtml(c.author)}</strong><p>${escapeHtml(c.content)}</p></article>`)
-    .join('');
+  list.innerHTML = '';
+  for (const c of data || []) {
+    const article = document.createElement('article');
+    const strong = document.createElement('strong');
+    const p = document.createElement('p');
+
+    strong.textContent = c.author || 'Anonymous';
+    p.textContent = c.content || '';
+
+    article.appendChild(strong);
+    article.appendChild(p);
+    list.appendChild(article);
+  }
 }
 
 form?.addEventListener('submit', async (e) => {
@@ -50,14 +60,5 @@ form?.addEventListener('submit', async (e) => {
   form.reset();
   cargarComentarios();
 });
-
-function escapeHtml(str) {
-  return String(str)
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;')
-    .replaceAll("'", '&#39;');
-}
 
 cargarComentarios();
