@@ -1,7 +1,7 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
 const SUPABASE_URL = 'https://exlpupbkybmsxhcbjpwu.supabase.co';
-const SUPABASE_KEY = 'PEGA_AQUI_TU_SB_PUBLISHABLE_COMPLETA';
+const SUPABASE_KEY = 'sb_publishable_G066gPFUJ-Oa0f-Yavep5w_Pmlg33DQ';
 
 const PAGE_SLUG = location.pathname.split('/').pop() || 'index.html';
 
