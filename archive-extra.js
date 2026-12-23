@@ -1,4 +1,6 @@
 window.archiveExtraIdeas = [
+   { href: 'luciddreamcommunication.html', title: 'Lucid Dreaming and Two-Way Dream Communication', category: 'psychology', preview: "Can people consciously recognize that they are dreaming and communicate with researchers through deliberate eye movements while remaining asleep?" },
+   { href: 'gutmicrobiomebrain.html', title: 'Gut–Microbiome–Brain Signaling', category: 'neuroscience', preview: 'How do gut microorganisms, dietary habits, and inflammation influence brain chemistry, emotional regulation, and mental well-being?' },
    { href: 'logarithmicequations.html', title: 'Logarithmic Equations', category: 'math', preview: 'Learn how to solve logarithmic equations using logarithmic properties, algebraic transformations, and domain restrictions.' },
    { href: 'vietnamwar.html', title: ' The Vietnam War', category: 'history', preview: 'How did Cold War rivalries, Vietnamese nationalism, and international intervention shape the Vietnam War and its lasting consequences?' },
    { href: 'landslideerosion.html',  title: 'Landslide and Erosion Susceptibility', category: 'geography', preview: 'How do terrain characteristics, intense rainfall, and wildfires influence landslide and erosion risk in mountainous regions?' },
