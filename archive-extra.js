@@ -1,4 +1,5 @@
 window.archiveExtraIdeas = [
+   { href: 'trigonometricequations.html', title: 'Trigonometric Equations: Finding Unknown Angles Using Sine, Cosine, Tangent, and the Unit Circle', category: 'math', preview: 'How can sine, cosine, tangent, and the unit circle be used to solve trigonometric equations and determine unknown angles?' },
    { href: 'luciddreamcommunication.html', title: 'Lucid Dreaming and Two-Way Dream Communication', category: 'psychology', preview: "Can people consciously recognize that they are dreaming and communicate with researchers through deliberate eye movements while remaining asleep?" },
    { href: 'gutmicrobiomebrain.html', title: 'Gut–Microbiome–Brain Signaling', category: 'neuroscience', preview: 'How do gut microorganisms, dietary habits, and inflammation influence brain chemistry, emotional regulation, and mental well-being?' },
    { href: 'logarithmicequations.html', title: 'Logarithmic Equations', category: 'math', preview: 'Learn how to solve logarithmic equations using logarithmic properties, algebraic transformations, and domain restrictions.' },
